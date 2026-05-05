@@ -19,11 +19,3 @@ A full-stack cybersecurity platform designed to monitor, analyze, and detect thr
 - Database: MongoDB / MySQL
 - Tools: Git, Kali Linux, Wireshark (if used)
 
-## 📸 Screenshots
-(Add your UI images here)
-
-## ⚙️ Installation
-
-```bash
-git clone https://github.com/your-username/SecureSphere.git
-cd SecureSphere
